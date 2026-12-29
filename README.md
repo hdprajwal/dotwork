@@ -7,7 +7,7 @@ lines. 44 components, installed with
 
 See them all at [dotwork.hdprajwal.dev](https://dotwork.hdprajwal.dev).
 
-![The word Dotwork in dots, above a bar chart, a globe, a cycle and a sunflower spiral](https://dotwork.hdprajwal.dev/opengraph-image)
+![The word Dotwork in dots, above a bar chart, a globe, a cycle and a sunflower spiral](.github/preview.png)
 
 ## Install
 
