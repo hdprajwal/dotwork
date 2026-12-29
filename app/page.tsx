@@ -32,16 +32,18 @@ export default function Home() {
           <Rule value={<span>for React</span>}>
             <h1>Micrographics</h1>
           </Rule>
-          <div className="flex flex-wrap items-center justify-between gap-x-10 gap-y-8 pt-10">
-            <Wordmark />
+          <div className="flex items-center justify-between gap-10 pt-10">
+            <Wordmark className="w-full lg:w-auto" />
             <Scatter
               text={String(ITEMS.length)}
               width={176}
-              className="ml-auto overflow-visible"
+              className="hidden overflow-visible lg:block"
             />
           </div>
-          <div className="flex flex-wrap items-center justify-between gap-x-10 gap-y-12 pt-14">
+          {/* On phones, three drawings in a row over a full-width label */}
+          <div className="grid grid-cols-3 items-center gap-x-6 gap-y-10 pt-10 sm:flex sm:justify-between sm:pt-14">
             <Spec
+              className="order-last col-span-3 w-full sm:order-none sm:w-54"
               title="Components"
               value={ITEMS.length}
               items={[
@@ -53,13 +55,13 @@ export default function Home() {
             />
             <Globe lat={35.7} lon={139.7} size={128} />
             <Cycle at={0.4} />
-            <Relief className="hidden lg:block" />
+            <Relief className="sm:hidden lg:block" />
           </div>
           <p className="pt-10">
             Small charts, clocks, icons and labels, made of dots and lines. Once
             installed, the code is yours to change.
           </p>
-          <div className="pt-20">
+          <div className="pt-16 lg:pt-20">
             <Code title="Install all" lang="bash" code={install(['all'])} />
           </div>
         </div>
