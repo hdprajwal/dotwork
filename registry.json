@@ -1,0 +1,2010 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dotwork",
+  "homepage": "https://dotwork.hdprajwal.dev",
+  "items": [
+    {
+      "name": "all",
+      "type": "registry:component",
+      "title": "Everything",
+      "description": "All 44 components.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/dots.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/dots.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/share.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/share.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/stacks.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/stacks.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/bars.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/bars.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/range.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/range.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/digits.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/digits.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/calendar.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/calendar.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/day.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/day.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/events.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/events.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/weather.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/weather.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/tracks.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/tracks.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/cycle.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/cycle.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/phases.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/phases.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/dial.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/dial.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/route.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/route.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/trip.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/trip.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/steps.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/steps.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/tree.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/tree.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/links.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/links.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/match.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/match.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/globe.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/globe.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/relief.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/relief.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/field.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/field.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/seeds.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/seeds.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/halftone.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/halftone.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/loops.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/loops.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/barcode.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/barcode.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/stamp.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/stamp.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/print-marks.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/print-marks.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/fill.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/fill.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/glyph.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/glyph.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/sky.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/sky.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/spec.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/spec.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/breath.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/breath.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/pulse.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/pulse.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/tempo.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/tempo.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/wave.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/wave.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/rain.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/rain.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/radar.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/radar.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/scatter.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/scatter.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/hole.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/hole.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/crumble.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/crumble.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/frame.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/frame.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/rows.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/rows.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork-motion.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork-motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "dots",
+      "type": "registry:component",
+      "title": "Dots",
+      "description": "A row of dots, filled up to a count and hollow up to a goal.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/dots.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/dots.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "share",
+      "type": "registry:component",
+      "title": "Share",
+      "description": "A part of a whole, as a block of dots.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/share.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/share.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "stacks",
+      "type": "registry:component",
+      "title": "Stacks",
+      "description": "Columns of stacked dots, with one picked out.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/stacks.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/stacks.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "bars",
+      "type": "registry:component",
+      "title": "Bars",
+      "description": "Thin lines side by side, scaled to the tallest.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/bars.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/bars.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "range",
+      "type": "registry:component",
+      "title": "Range",
+      "description": "A least and a most, as tall and short lines.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/range.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/range.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "digits",
+      "type": "registry:component",
+      "title": "Digits",
+      "description": "Numbers on a dot matrix.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/digits.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/digits.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "calendar",
+      "type": "registry:component",
+      "title": "Calendar",
+      "description": "A row for each month and a dot for each day, sized by value.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/calendar.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/calendar.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "day",
+      "type": "registry:component",
+      "title": "Day",
+      "description": "How much of the day has gone.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/day.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/day.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "events",
+      "type": "registry:component",
+      "title": "Events",
+      "description": "Things that happened, stacked at their time on a line.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/events.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/events.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "weather",
+      "type": "registry:component",
+      "title": "Weather",
+      "description": "A forecast: the sky each day, with its high and low on one scale.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/weather.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/weather.tsx"
+        },
+        {
+          "path": "registry/dotwork/components/sky.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/sky.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tracks",
+      "type": "registry:component",
+      "title": "Tracks",
+      "description": "Rows of dots filled from a start to an end.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/tracks.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/tracks.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cycle",
+      "type": "registry:component",
+      "title": "Cycle",
+      "description": "A cycle as a ring that swells and shrinks, with a marker for now.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/cycle.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/cycle.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "phases",
+      "type": "registry:component",
+      "title": "Phases",
+      "description": "Moon phases, from new to full and back.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/phases.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/phases.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "dial",
+      "type": "registry:component",
+      "title": "Dial",
+      "description": "A reading on a ticked scale.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/dial.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/dial.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "route",
+      "type": "registry:component",
+      "title": "Route",
+      "description": "Stops on a line, with the distance travelled.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/route.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/route.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "trip",
+      "type": "registry:component",
+      "title": "Trip",
+      "description": "Two places, the line between them and how far along you are.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/trip.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/trip.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "steps",
+      "type": "registry:component",
+      "title": "Steps",
+      "description": "Numbered steps with an icon each.",
+      "files": [
+        {
+          "path": "registry/dotwork/components/steps.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/steps.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tree",
+      "type": "registry:component",
+      "title": "Tree",
+      "description": "One root with many branches, and an optional loose end.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/tree.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/tree.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "links",
+      "type": "registry:component",
+      "title": "Links",
+      "description": "Two lists and the lines that join them.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/links.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/links.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "match",
+      "type": "registry:component",
+      "title": "Match",
+      "description": "Two words compared letter by letter.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/match.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/match.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "globe",
+      "type": "registry:component",
+      "title": "Globe",
+      "description": "A wireframe globe turned to a place.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/globe.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/globe.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "relief",
+      "type": "registry:component",
+      "title": "Relief",
+      "description": "A surface drawn as stacked ridge lines.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/relief.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/relief.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "field",
+      "type": "registry:component",
+      "title": "Field",
+      "description": "A grid of needles that follow a direction.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/field.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/field.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "seeds",
+      "type": "registry:component",
+      "title": "Seeds",
+      "description": "Dots in a sunflower spiral.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/seeds.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/seeds.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "halftone",
+      "type": "registry:component",
+      "title": "Halftone",
+      "description": "A gradient made of dots that change size.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/halftone.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/halftone.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "loops",
+      "type": "registry:component",
+      "title": "Loops",
+      "description": "Overlapping circles set around a ring.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/loops.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/loops.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "barcode",
+      "type": "registry:component",
+      "title": "Barcode",
+      "description": "A barcode that scans, in Code 39.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/barcode.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/barcode.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "stamp",
+      "type": "registry:component",
+      "title": "Stamp",
+      "description": "Words set around a circle, with room for an icon.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/stamp.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/stamp.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "print-marks",
+      "type": "registry:component",
+      "title": "Print marks",
+      "description": "A printer's crop marks, targets and colour bar.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/print-marks.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/print-marks.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fill",
+      "type": "registry:component",
+      "title": "Fill",
+      "description": "Six hatched textures to use in place of flat colour.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/fill.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/fill.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "glyph",
+      "type": "registry:component",
+      "title": "Glyph",
+      "description": "A set of 30 thin line icons.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/glyph.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/glyph.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sky",
+      "type": "registry:component",
+      "title": "Sky",
+      "description": "A set of 12 weather icons made of dots.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/sky.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/sky.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        }
+      ]
+    },
+    {
+      "name": "spec",
+      "type": "registry:component",
+      "title": "Spec",
+      "description": "A spec label: a title, lines joined by dotted leaders, and a strip for a drawing.",
+      "files": [
+        {
+          "path": "registry/dotwork/components/spec.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/spec.tsx"
+        }
+      ]
+    },
+    {
+      "name": "breath",
+      "type": "registry:component",
+      "title": "Breath",
+      "description": "A breathing guide: in, hold, out.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/breath.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/breath.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork-motion.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork-motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "pulse",
+      "type": "registry:component",
+      "title": "Pulse",
+      "description": "Dots that beat together at a real rate.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/pulse.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/pulse.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork-motion.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork-motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tempo",
+      "type": "registry:component",
+      "title": "Tempo",
+      "description": "A beat moving past, with each hit marked.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/tempo.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/tempo.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork-motion.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork-motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "wave",
+      "type": "registry:component",
+      "title": "Wave",
+      "description": "A moving wave, as long or short as you like.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/wave.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/wave.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork-motion.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork-motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "rain",
+      "type": "registry:component",
+      "title": "Rain",
+      "description": "Falling lines, one for each thing you count.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/rain.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/rain.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork-motion.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork-motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "radar",
+      "type": "registry:component",
+      "title": "Radar",
+      "description": "A sweep that lights the dots it passes.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/radar.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/radar.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork-motion.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork-motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "scatter",
+      "type": "registry:component",
+      "title": "Scatter",
+      "description": "Numbers whose dots move away from the pointer.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/scatter.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/scatter.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork-motion.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork-motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "hole",
+      "type": "registry:component",
+      "title": "Hole",
+      "description": "A field of dots pushed aside by the pointer.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/hole.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/hole.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork-motion.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork-motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "crumble",
+      "type": "registry:component",
+      "title": "Crumble",
+      "description": "Numbers that fall into a pile, then stand up again.",
+      "cssVars": {
+        "theme": {
+          "color-dot-teal": "var(--dot-teal)",
+          "color-dot-blue": "var(--dot-blue)",
+          "color-dot-orange": "var(--dot-orange)",
+          "color-dot-green": "var(--dot-green)",
+          "color-dot-pink": "var(--dot-pink)"
+        },
+        "light": {
+          "dot-teal": "#0891a3",
+          "dot-blue": "#2f4bff",
+          "dot-orange": "#e2500a",
+          "dot-green": "#1f8a3b",
+          "dot-pink": "#d6247f"
+        },
+        "dark": {
+          "dot-teal": "#14a3b8",
+          "dot-blue": "#5b74ff",
+          "dot-orange": "#f0672a",
+          "dot-green": "#35a853",
+          "dot-pink": "#e84a98"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/dotwork/components/crumble.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/crumble.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork.tsx"
+        },
+        {
+          "path": "registry/dotwork/lib/dotwork-motion.tsx",
+          "type": "registry:lib",
+          "target": "@lib/dotwork-motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "frame",
+      "type": "registry:component",
+      "title": "Frame",
+      "description": "A title, a line, a value, one drawing and short captions.",
+      "files": [
+        {
+          "path": "registry/dotwork/components/frame.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/frame.tsx"
+        }
+      ]
+    },
+    {
+      "name": "rows",
+      "type": "registry:component",
+      "title": "Rows",
+      "description": "Drawings in rows, each with a name and a value.",
+      "files": [
+        {
+          "path": "registry/dotwork/components/rows.tsx",
+          "type": "registry:component",
+          "target": "@components/dotwork/rows.tsx"
+        }
+      ]
+    }
+  ]
+}

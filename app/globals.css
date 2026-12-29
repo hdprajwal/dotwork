@@ -1,0 +1,96 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  color-scheme: light;
+  --background: #f1f3f2;
+  --foreground: #14181c;
+  --muted-foreground: #59625f;
+  --border: #14181c2e;
+  --dot-teal: #0891a3;
+  --dot-blue: #2f4bff;
+  --dot-orange: #e2500a;
+  --dot-green: #1f8a3b;
+  --dot-pink: #d6247f;
+  /* Grammar is grey, names and values take the accents. Some are deepened,
+     as small text needs more contrast than dots do */
+  --code-foreground: var(--foreground);
+  --code-token-keyword: var(--muted-foreground);
+  --code-token-punctuation: var(--muted-foreground);
+  --code-token-comment: var(--muted-foreground);
+  --code-token-function: var(--dot-blue);
+  --code-token-constant: #0a7383;
+  --code-token-string: #b83f05;
+  --code-token-string-expression: var(--code-token-string);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #131517;
+  --foreground: #e6e9e7;
+  --muted-foreground: #98a19d;
+  --border: #e6e9e72e;
+  --dot-teal: #14a3b8;
+  --dot-blue: #5b74ff;
+  --dot-orange: #f0672a;
+  --dot-green: #35a853;
+  --dot-pink: #e84a98;
+  --code-token-function: #7d90ff;
+  --code-token-constant: var(--dot-teal);
+  --code-token-string: var(--dot-orange);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --font-mono: var(--font-dm-mono);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-padding-top: 4.5rem;
+  }
+  body {
+    @apply bg-background text-foreground font-mono text-sm;
+  }
+  :focus-visible {
+    outline: 2px solid;
+    outline-offset: 3px;
+  }
+  button {
+    cursor: pointer;
+  }
+  ::selection {
+    background: var(--dot-orange);
+    color: var(--background);
+  }
+}
+
+@utility link {
+  text-decoration: underline;
+  text-decoration-color: var(--border);
+  text-underline-offset: 5px;
+  &:hover {
+    text-decoration-color: currentColor;
+  }
+}
+
+/* Printer's crop marks at each corner */
+@utility crop {
+  background:
+    linear-gradient(currentColor 0 0) 0 0 / 10px 1px,
+    linear-gradient(currentColor 0 0) 0 0 / 1px 10px,
+    linear-gradient(currentColor 0 0) 100% 0 / 10px 1px,
+    linear-gradient(currentColor 0 0) 100% 0 / 1px 10px,
+    linear-gradient(currentColor 0 0) 0 100% / 10px 1px,
+    linear-gradient(currentColor 0 0) 0 100% / 1px 10px,
+    linear-gradient(currentColor 0 0) 100% 100% / 10px 1px,
+    linear-gradient(currentColor 0 0) 100% 100% / 1px 10px;
+  background-repeat: no-repeat;
+}
