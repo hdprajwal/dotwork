@@ -18,9 +18,10 @@ export const GET = () =>
 
 > ${DESCRIPTION}
 
+- If the project has no \`components.json\`, run \`npx shadcn@latest init\` first.
 - Install one: \`${install(['bars'])}\`
 - Install all: \`${install(['all'])}\`
-- Needs Tailwind CSS 4 and the \`cn\` utility that shadcn adds.
+- Needs React, Tailwind CSS 4 and the \`cn\` utility that shadcn adds.
 - Import from \`@/components/dotwork/<name>\`. The export is the name in PascalCase: \`print-marks\` is \`PrintMarks\`.
 - \`color\` and \`accent\` take \`ink\` (the text colour), \`teal\`, \`blue\`, \`orange\`, \`green\`, \`pink\` or any CSS colour.
 - Components are hidden from screen readers unless you pass \`aria-label\`.

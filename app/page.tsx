@@ -5,7 +5,7 @@ import { Rule } from '@/components/rule';
 import { Wordmark } from '@/components/wordmark';
 import { DEMOS } from '@/demos';
 import { GROUPS, ITEMS } from '@/lib/catalog';
-import { install } from '@/lib/site';
+import { PROMPT, install } from '@/lib/site';
 import { Cycle } from '@/registry/dotwork/components/cycle';
 import { Globe } from '@/registry/dotwork/components/globe';
 import { Relief } from '@/registry/dotwork/components/relief';
@@ -61,8 +61,9 @@ export default function Home() {
             Small charts, clocks, icons and labels, made of dots and lines. Once
             installed, the code is yours to change.
           </p>
-          <div className="pt-16 lg:pt-20">
+          <div className="grid gap-16 pt-16 lg:gap-20 lg:pt-20">
             <Code title="Install all" lang="bash" code={install(['all'])} />
+            <Code title="Agent prompt" lang="text" code={PROMPT} />
           </div>
         </div>
       }

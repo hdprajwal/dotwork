@@ -52,7 +52,8 @@ import { Bars } from '@/components/dotwork/bars';
 - **Server components:** everything but the animated ones renders with no
   client JavaScript.
 - **Coding agents:** [llms.txt](https://dotwork.hdprajwal.dev/llms.txt) lists
-  every component with its install address.
+  every component with its install address, and
+  [the site](https://dotwork.hdprajwal.dev) has a prompt to paste.
 
 ## Work on it
 

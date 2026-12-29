@@ -26,6 +26,7 @@ export async function Code({
           className={cn(
             'max-h-[36rem] overflow-auto leading-relaxed',
             // A command stays ink after its first word
+            lang === 'text' && 'wrap-anywhere whitespace-pre-wrap',
             lang === 'bash' && '[--code-token-string:var(--foreground)]'
           )}
         >
